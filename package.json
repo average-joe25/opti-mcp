@@ -1,0 +1,33 @@
+{
+  "name": "opti-mcp",
+  "version": "1.0.0",
+  "description": "MCP server with Google OR-Tools for solving Mixed Integer Programming problems",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "opti-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "optimization",
+    "or-tools",
+    "mip",
+    "linear-programming",
+    "integer-programming"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "python-shell": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
